@@ -23,35 +23,44 @@ memory and release it. Use a mutex to protect the memories.
 Custom UART files:
 - UART.h
 - UART.c
+
 Use these files to expand UART functionality and add custom wrapper
 function for function defined in IfxAsclin_Asc.h and IfxAsclin_Asc.c
+
 Aurix UART files
 - Asclin/Asc/IfxAsclin_Asc.h
 - Asclin/Asc/IfxAsclin_Asc.c
+
 UART functionality provided by Aurix. Used in the custom UART Files Aurix Interrupt files
 - Cpu/Irq/IfxCpu_Irq.h
 - Cpu/Irq/IfxCpu_Irq.c
+
 Interrupt files (needed for UART communication)
 Aurix Mutex files
 - Cpu/Std/IfxCpu.h
 - Cpu/Std/IfxCpu.c
+
 Mutex functionality provided by the Aurix board
+
 Aurix SPI Files are in the Folder
 Libraries/ILLD/TC27D/QSPI
+
 Aurix I2C Files are in the Folder
 Libraries/ILLD/TC27D/I2C
+
 Hint: You can find the Aurix files in the Project under
 Libraries/iLLD/TC27D/Tricore/<PATH_TO_FILE>
 i.e.: Libraries/iLLD/TC27D/Tricore/Asclin/Asc/IfxAsclin_Asc.h
 ## Hardware
 Use CON 1 for I2C and CON 2 for SPI communication.
 (CON 1 is not reliable for SPI communication.)
-Links
+## Links
 https://www.mikroe.com/environment-3-click
 http://download.mikroe.com/documents/datasheets/BME688%20Datasheet.pdf
 https://www.mikroe.com/oximeter-5-click
 http://download.mikroe.com/documents/datasheets/MAX30102_datasheet.pdf
-Relevant Documents
+
+## Relevant Documents
 - Aurix_Unleashed.pdf
 - TC275SB_clickShield_PinLayout.pdf
 - TC275SB_clickShield_Schematic.pdf
