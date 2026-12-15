@@ -39,8 +39,6 @@ desktop.ini
 # Eclipse workspace
 .metadata/
 
-# AURIX ADS generated output
-TriCore Debug (GCC)/
 
 # Additional compiler output
 *.log
